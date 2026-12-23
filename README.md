@@ -66,7 +66,7 @@ I'm a software engineer based in Hanoi, Vietnam 🇻🇳, with a focus on buildi
 
 - **FPT University, Vietnam** — Software Engineering | GPA: 3.4/4.0
 - **100% FPT University Scholarship**
-- **English:** TOEIC 760/990
+- [English: TOEIC 760/990](https://drive.google.com/file/d/1Tj-CZMKr97WcST3vPlIpHhX_BGXYjyEN/view?usp=sharing)
 - [Software Development Lifecycle — Coursera](https://www.coursera.org/account/accomplishments/specialization/certificate/DCSN7XL3MUPS)
 - [Computer Communications — Coursera](https://www.coursera.org/account/accomplishments/specialization/certificate/YPWYPEZ2FDHX)
 - [Web Design for Everybody — Coursera](https://www.coursera.org/account/accomplishments/specialization/certificate/76LSW2PDWHRG)
