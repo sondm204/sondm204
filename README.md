@@ -1,67 +1,86 @@
-<!-- <img align="left" width="400" src="https://github.githubassets.com/images/modules/profile/profile-first-repo.svg" /> -->
-<img align="right" width="64" src="https://github.com/sondm204.png" />
-<!-- <img align="right" width="64" src="https://img.icons8.com/color/48/vietnam-circular.png" /> -->
-
-<h2 align="center">Hi 👋, I'm sondm204</h2>
-<p align="center">
-  <h3 align="center">A passionate developer from Vietnam 🇻🇳 </h3>
-</p>
-
-> ✍ I'm a software developer at [Finy](https://finy.vn/).
-
-<br />
-
-[![Join the chat at https://gitter.im/sondm204/Github-Profile-Tutorial](https://badges.gitter.im/sondm204/Github-Profile-Tutorial.svg)](https://gitter.im/sondm204/Github-Profile-Tutorial?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-![](https://komarev.com/ghpvc/?username=sondm204&style=flat-square)
-
-## 📫 How to reach me:
+<h1 align="center">Hi 👋, I'm Duong Minh Son</h1>
+<h3 align="center">Backend Developer | Java & Spring Boot | Microservices</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/sondm204" target="_blank">
-    <img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/>
-  </a>
-  <a href="https://www.facebook.com/sondm.204" alt="Facebook">
-    <img src="https://img.icons8.com/fluent/48/000000/facebook-new.png" target="_blank" />
-  </a> 
-  <a href="https://github.com/sondm204" alt="Github">
-    <img src="https://img.icons8.com/fluent/48/000000/github.png"/>
-  </a> 
-  <a href="mailto:sondm204.work@gmail.com" alt="Email">
-    <img src="https://img.icons8.com/fluent/48/000000/mailing.png"/>
-  </a>
+  <a href="https://sondm204.com"><img src="https://img.shields.io/badge/Portfolio-252525?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/sondm204/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:sondm204.work@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=sondm204&style=flat-square" alt="Profile views"/>
 </p>
 
-## Skills:
+## 👨‍💻 About Me
+
+I'm a software engineer based in Hanoi, Vietnam 🇻🇳, with a focus on building reliable, scalable backend systems using Java and Spring Boot.
+
+- 💼 Backend Developer at Lendbiz / Finy / 3Gang and Fullstack Web Developer at Pandas Software.
+- ⚙️ Experienced in microservices, event-driven architecture, RESTful APIs and distributed systems.
+- 🔧 Interested in system design, data consistency, observability and CI/CD.
+- 🌱 Open to new Backend Developer opportunities.
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| Languages | Java, TypeScript, JavaScript, C# |
+| Backend | Spring Boot, Spring Cloud, Spring Security, JPA/Hibernate, Express.js, .NET |
+| Frontend | React, Next.js |
+| Databases & Caching | PostgreSQL, MySQL, MongoDB, SQL Server, Redis |
+| Messaging & IoT | Apache Kafka, MQTT |
+| DevOps & Cloud | Docker, Jenkins, GitLab CI/CD, Google Cloud |
+| Observability | Grafana, Distributed Tracing, Centralized Logging, Health Checks |
+| Development Tools | Git, GitHub, Jira |
+
+## 🏗️ Backend & System Design
+
+- Microservices and Event-Driven Architecture
+- RESTful API Design and Third-Party API Integration
+- Distributed Locking, Outbox Pattern and Saga Pattern
+- Authentication & Authorization with Keycloak, OAuth 2.0 and JWT
+- Database Design, Caching and Data Consistency
+
+## 💼 Experience
+
+### Backend Developer — Lendbiz / Finy / 3Gang
+*May 2026 – Present*
+
+- Design and develop Java/Spring Boot microservices, including Notification, Storage, Credit Limit and Referral services.
+- Integrate external financial service providers and develop reusable services for internal systems and partners.
+- Implement distributed locking, Kafka-based processing and the Outbox Pattern to support reliable distributed workflows.
+- Improve operational visibility through distributed tracing, logging, monitoring and health checks.
+
+### Fullstack Web Developer — Pandas Software
+*October 2024 – Present · Hybrid*
+
+- Develop backend and frontend services for a Facebook page management platform, covering orders, messaging, transactions and content management.
+- Build RESTful APIs using Spring Boot, optimize performance with caching and implement event-driven integrations.
+- Develop React/TypeScript applications and contribute to IoT solutions using MQTT.
+
+### Software Engineer Intern — FPT Software
+*December 2024 – April 2025*
+
+- Contributed to a healthcare management system.
+- Developed a reusable authentication and authorization service using Keycloak.
+- Built an AI-powered assistant using the OpenAI API.
+
+## 🎓 Education & Certifications
+
+- **FPT University, Vietnam** — Software Engineering | GPA: 3.4/4.0
+- **100% FPT University Scholarship**
+- **English:** TOEIC 760/990
+- [Software Development Lifecycle — Coursera](https://www.coursera.org/account/accomplishments/specialization/certificate/DCSN7XL3MUPS)
+- [Computer Communications — Coursera](https://www.coursera.org/account/accomplishments/specialization/certificate/YPWYPEZ2FDHX)
+- [Web Design for Everybody — Coursera](https://www.coursera.org/account/accomplishments/specialization/certificate/76LSW2PDWHRG)
+
+## 🤝 Community
+
+**JCI Thang Long** — Vice Event Director (VED), Technology & Digital Transformation
+
+- Global Citizen Day 2026
+- New Year Convention 2027
+
+## 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://img.icons8.com/color/48/000000/microsoft-sql-server.png"/>
-  <img src="https://img.icons8.com/color/48/000000/mysql-logo.png"/>
-  <img src="https://img.icons8.com/color/48/000000/git.png"/>
-  <img src="https://img.icons8.com/color/48/000000/github-2.png"/>
-  <img src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/>
-  <img src="https://img.icons8.com/color/48/000000/spring-logo.png"/>
-  <img src="https://img.icons8.com/color/48/000000/redis--v2.png"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sondm204&show_icons=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub stats"/>
+  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sondm204&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages"/>
 </p>
-
-## Activities:
-
-<table style="width:100%;">
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sondm204&bg_color=FFFFFF00&text_color=179fa3&layout=compact&hide=CSS&langs_count=10&custom_title=Top%20ngôn%20ngữ%20được%20dùng" alt="sondm204" width="100%"/>
-      <img src="https://github-readme-stats.vercel.app/api?username=sondm204&bg_color=FFFFFF00&text_color=179fa3&show_icons=true&count_private=true&include_all_commits=true&custom_title=Hoạt%20động%20trên%20Github" alt="sondm204" width="100%"/>
-    </td>
-    <td>
-      <p align="center"> 
-        <img src="https://cdn.dribbble.com/users/1059583/screenshots/4171367/coding-freak.gif" alt="dev" width="100%"/>
-      </p>
-    </td>
-  </tr>
-</table>
-
-# Certificates:
-
-<img align="right" width="400" src="https://github.githubassets.com/images/modules/profile/profile-joined-github.svg">
-
-- [![COURSERA](https://img.shields.io/badge/-COURSERA-green) Software Development Lifecycle](https://www.coursera.org/account/accomplishments/specialization/certificate/DCSN7XL3MUPS)
-- [![COURSERA](https://img.shields.io/badge/-COURSERA-green) Computer Communications](https://www.coursera.org/account/accomplishments/specialization/certificate/YPWYPEZ2FDHX)
-- [![COURSERA](https://img.shields.io/badge/-COURSERA-green) Web Design for Everybody: Basics of Web Development & Coding](https://www.coursera.org/account/accomplishments/specialization/certificate/76LSW2PDWHRG)
