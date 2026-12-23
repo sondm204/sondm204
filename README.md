@@ -7,7 +7,7 @@
   <h3 align="center">A passionate developer from Vietnam 🇻🇳 </h3>
 </p>
 
-> ✍ I'm a software developer at [FPT Software](https://fptsoftware.com/).
+> ✍ I'm a software developer at [Finy](https://finy.vn/).
 
 <br />
 
